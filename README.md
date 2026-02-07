@@ -5,10 +5,17 @@ Because running each model in the background for benchmarks would take too much 
 
 model list - 
 GPT-4 / GPT-4o
+
 Claude 3 Opus
+
 LLaMA 3 70B
+
 Mixtral 8×7B
+
 Mistral 7B
+
 Gemma 7B
+
 Falcon 40B
+
 Phi-2
